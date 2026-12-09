@@ -4,15 +4,6 @@ Robotics software engineer working with ROS 2. I build the software between a ro
  
 MSc Robotics Engineering, University of Genova; thesis at ETH Zurich (SCAI Lab) on real-time multimodal sensing with ROS 2. Open to junior robotics software roles in Europe and to freelance ROS 2 work.
  
-<p align="center">
-  <a href="https://github.com/mohamedeyaad/g1-walk-sim2sim"><img src="g1-walk.webp" width="224" height="168" alt="Unitree G1 walking policy running in MuJoCo"></a>
-  <a href="https://github.com/mohamedeyaad/aruco_visual_servoing"><img src="rosbot-servoing.webp" width="224" height="168" alt="Camera view from a Husarion ROSbot 2 turning to an ArUco marker and centering it"></a>
-  <a href="https://github.com/mohamedeyaad/ros2-plansys2-aruco-explorer"><img src="plansys2-mission.webp" width="168" height="168" alt="RViz map of the robot following its planned path during a PlanSys2 mission"></a>
-  <a href="https://mohamedeyaad.github.io/pages/robusta.html"><img src="robusta.webp" width="126" height="168" alt="Robusta, a three-tier service robot, driving across a tiled floor"></a>
-  <br>
-  <sub>G1 walking policy in MuJoCo · ROSbot 2 camera view centering an ArUco marker (real robot)<br>PlanSys2 mission in RViz (Gazebo simulation, sped up) · Robusta, built in a 2022 team project (real robot)</sub>
-</p>
- 
 #### Projects
  
 - **Humanoid walking policy: RL training to ROS 2 nodes, in simulation.**
